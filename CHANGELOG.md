@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.2.2](https://github.com/mogenius/platform-defaults/compare/v1.2.1...v1.2.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/controlplaneio-fluxcd/charts/flux-operator docker tag to v0.64.0 ([8e5174e](https://github.com/mogenius/platform-defaults/commit/8e5174ea87098f6a3cef98e36636141bf261964e))
+* **deps:** update ghcr.io/mogenius/helm-charts/renovate-operator docker tag to v7 ([86a73e6](https://github.com/mogenius/platform-defaults/commit/86a73e671286067c7b95de65816e898a109f1c35))
+* **deps:** update ghcr.io/mogenius/vibe-coding-gitops-infra docker tag to v1.18.1 ([#154](https://github.com/mogenius/platform-defaults/issues/154)) ([4020fde](https://github.com/mogenius/platform-defaults/commit/4020fde085f207b40d568694b4147b3fafc3e216))
+* **deps:** update ghcr.io/mogenius/vibe-coding-gitops-infra docker tag to v1.18.4 ([#157](https://github.com/mogenius/platform-defaults/issues/157)) ([7194456](https://github.com/mogenius/platform-defaults/commit/71944560b08e719233069ed9cbda314bef718cef))
+* **deps:** update helm release argo-cd to v10.18.4 ([#146](https://github.com/mogenius/platform-defaults/issues/146)) ([cfccc56](https://github.com/mogenius/platform-defaults/commit/cfccc569a3421d85996c8e1fbb4edf8c568056e1))
+* **deps:** update helm release argo-cd to v10.20.4 ([d758032](https://github.com/mogenius/platform-defaults/commit/d75803280ebb439c738d316af9f53df9d405e69f))
+* **deps:** update helm release kube-prometheus-stack to v94 ([cb80f37](https://github.com/mogenius/platform-defaults/commit/cb80f37749e7d6912755b4b88f4d39d0937b5186))
+* **deps:** update helm release traefik to v42.4.3 ([#147](https://github.com/mogenius/platform-defaults/issues/147)) ([2290a59](https://github.com/mogenius/platform-defaults/commit/2290a59efe0ae913aa194bfd972a8e998ee1e276))
+* **deps:** update helm release traefik to v43 ([03e9d93](https://github.com/mogenius/platform-defaults/commit/03e9d938f5d36d93a4fe6145a82c70210ff45922))
+
 ## [1.2.1](https://github.com/mogenius/platform-defaults/compare/v1.2.0...v1.2.1) (2026-11-23)
 
 
