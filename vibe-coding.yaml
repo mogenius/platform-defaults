@@ -2,5 +2,5 @@ apiVersion: mogenius.com/v1alpha1
 kind: PlatformDefault
 spec:
   # renovate: datasource=docker packageName=ghcr.io/mogenius/vibe-coding-gitops-infra
-  version: 1.18.5
+  version: 1.20.4
   valuesObject: {}
