@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.2.3](https://github.com/mogenius/platform-defaults/compare/v1.2.2...v1.2.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/controlplaneio-fluxcd/charts/flux-operator docker tag to v0.64.1 ([#160](https://github.com/mogenius/platform-defaults/issues/160)) ([04e35a3](https://github.com/mogenius/platform-defaults/commit/04e35a30490ea863fad7c1c5ed5960bd511246f4))
+* **deps:** update ghcr.io/controlplaneio-fluxcd/charts/flux-operator docker tag to v0.65.0 ([32f6acc](https://github.com/mogenius/platform-defaults/commit/32f6acc460e33793fdfca740c457a3329db1fca8))
+* **deps:** update ghcr.io/mogenius/helm-charts/renovate-operator docker tag to v7.2.0 ([4e351b2](https://github.com/mogenius/platform-defaults/commit/4e351b209f11df8dcd425b1a3b79b4f4e1d7d60a))
+* **deps:** update ghcr.io/mogenius/vibe-coding-gitops-infra docker tag to v1.18.5 ([#164](https://github.com/mogenius/platform-defaults/issues/164)) ([c3be9f1](https://github.com/mogenius/platform-defaults/commit/c3be9f196a3e30e5b7465dbbd1b1e280bd1d0ff6))
+* **deps:** update ghcr.io/mogenius/vibe-coding-gitops-infra docker tag to v1.20.4 ([1e0ce1c](https://github.com/mogenius/platform-defaults/commit/1e0ce1cd15f86530246639d64e9e01abcce04cf9))
+* **deps:** update ghcr.io/mogenius/vibe-coding-gitops-infra docker tag to v1.21.1 ([da8f35a](https://github.com/mogenius/platform-defaults/commit/da8f35adfc7ba6ee15996facba9907dec1311a75))
+* **deps:** update helm release alloy to v1.16.1 ([#167](https://github.com/mogenius/platform-defaults/issues/167)) ([c8c71f6](https://github.com/mogenius/platform-defaults/commit/c8c71f6f88e2674b628a885c0a6908bc0fbd7056))
+* **deps:** update helm release argo-cd to v10.20.10 ([3618305](https://github.com/mogenius/platform-defaults/commit/361830558868aadd9e3d440ab1856cb8495c4d48))
+* **deps:** update helm release argo-cd to v10.20.11 ([#176](https://github.com/mogenius/platform-defaults/issues/176)) ([72065b2](https://github.com/mogenius/platform-defaults/commit/72065b24083a69ec8f13879faf572bd8dab28b36))
+* **deps:** update helm release argo-cd to v10.20.6 ([#163](https://github.com/mogenius/platform-defaults/issues/163)) ([c3af764](https://github.com/mogenius/platform-defaults/commit/c3af7647126bc6e3417704b772dab53e9ed25900))
+* **deps:** update helm release argo-cd to v10.20.9 ([#168](https://github.com/mogenius/platform-defaults/issues/168)) ([78fa3bd](https://github.com/mogenius/platform-defaults/commit/78fa3bd6fa9940a0e9fcca15451135d5ca91737f))
+* **deps:** update helm release kube-prometheus-stack to v94.7.1 ([6d66ffe](https://github.com/mogenius/platform-defaults/commit/6d66ffed9ad5ad8e44359e67b4f3e9095a460c2d))
+* **deps:** update helm release kube-prometheus-stack to v96 ([b2ac6e1](https://github.com/mogenius/platform-defaults/commit/b2ac6e1e9bcd41e8a34c05e90c2e6cd9504b771f))
+* **deps:** update helm release mogenius-agent-sandbox to v1.4.1 ([7706452](https://github.com/mogenius/platform-defaults/commit/7706452811f7caa06a8dacf28e600cbaff291af9))
+* **deps:** update helm release traefik to v43.2.0 ([ce176e4](https://github.com/mogenius/platform-defaults/commit/ce176e4e2ff6254264500945069ba542b624af0a))
+* **deps:** update helm release traefik to v43.3.0 ([062cd50](https://github.com/mogenius/platform-defaults/commit/062cd5051369f47752a71ae9deb313ea5846a24c))
+
 ## [1.2.2](https://github.com/mogenius/platform-defaults/compare/v1.2.1...v1.2.2) (2026-12-07)
 
 
