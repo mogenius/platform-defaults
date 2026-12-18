@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.4](https://github.com/mogenius/platform-defaults/compare/v1.2.3...v1.2.4) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/mogenius/vibe-coding-gitops-infra docker tag to v1.21.2 ([#183](https://github.com/mogenius/platform-defaults/issues/183)) ([0c86103](https://github.com/mogenius/platform-defaults/commit/0c861030d3c295ba201e77ec38d82feb3004590e))
+* **deps:** update ghcr.io/mogenius/vibe-coding-gitops-infra docker tag to v1.21.4 ([#189](https://github.com/mogenius/platform-defaults/issues/189)) ([a9c408d](https://github.com/mogenius/platform-defaults/commit/a9c408d095f6b6bca884ea335a20ee76ee70f12e))
+* **deps:** update helm release argo-cd to v10.20.12 ([#180](https://github.com/mogenius/platform-defaults/issues/180)) ([ae785ce](https://github.com/mogenius/platform-defaults/commit/ae785ce62caec09de37ecc729c25e90b68701456))
+* **deps:** update helm release cert-manager to v1.21.4 ([#185](https://github.com/mogenius/platform-defaults/issues/185)) ([4428082](https://github.com/mogenius/platform-defaults/commit/44280822ae6c8018f80c526aa3eca7b0fe9411c7))
+* **deps:** update helm release kube-prometheus-stack to v96.2.2 ([#182](https://github.com/mogenius/platform-defaults/issues/182)) ([a91fa28](https://github.com/mogenius/platform-defaults/commit/a91fa289f3502a72389c187cdeb129e574d6c552))
+* **deps:** update helm release traefik to v43.3.1 ([#186](https://github.com/mogenius/platform-defaults/issues/186)) ([a359ead](https://github.com/mogenius/platform-defaults/commit/a359ead73bcee51e1e30093ad06d8f607eef3f98))
+
 ## [1.2.3](https://github.com/mogenius/platform-defaults/compare/v1.2.2...v1.2.3) (2026-12-14)
 
 
