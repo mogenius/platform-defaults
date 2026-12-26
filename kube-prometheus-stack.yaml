@@ -2,5 +2,5 @@ apiVersion: mogenius.com/v1alpha1
 kind: PlatformDefault
 spec:
   # renovate: datasource=helm registryUrl=https://prometheus-community.github.io/helm-charts chart=kube-prometheus-stack
-  version: 96.2.2
+  version: 96.11.0
   valuesObject: {}
